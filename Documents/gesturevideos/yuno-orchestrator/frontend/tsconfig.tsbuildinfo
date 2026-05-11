@@ -1,0 +1,1 @@
+{"root":["./src/App.tsx","./src/main.tsx","./src/components/AgentsView.tsx","./src/components/ChatView.tsx","./src/components/LiveMonitor.tsx","./src/components/WorkflowsView.tsx","./src/lib/api.ts"],"version":"5.9.3"}

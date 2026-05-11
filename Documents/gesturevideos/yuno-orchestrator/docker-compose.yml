@@ -1,0 +1,24 @@
+# Optional containerised run.  Local-first is recommended (faster iteration,
+# real Telegram polling), but this exists so reviewers can spin up the
+# backend with one command.
+#
+#   docker compose up --build
+#
+# The frontend is built statically into backend/static and served by FastAPI
+# on the same port, so :8000 is the only port you need.
+
+services:
+  yuno:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: yuno-orchestrator
+    ports:
+      - "8000:8000"
+    env_file:
+      - .env
+    volumes:
+      - ./data:/app/data
+    environment:
+      DATABASE_URL: sqlite+aiosqlite:////app/data/yuno.db
+    restart: unless-stopped

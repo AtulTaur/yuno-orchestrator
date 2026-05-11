@@ -1,0 +1,32 @@
+# env / secrets
+.env
+.env.local
+*.env
+
+# python
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# db
+*.db
+*.db-journal
+*.sqlite
+*.sqlite3
+
+# node / vite
+node_modules/
+dist/
+.vite/
+
+# editor
+.vscode/
+.idea/
+.DS_Store
+
+# logs
+*.log
